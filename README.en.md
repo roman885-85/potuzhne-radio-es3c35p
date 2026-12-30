@@ -1,5 +1,7 @@
 # POTUZHNE RADIO — ES3C35P board (3.5″)
 
+[☕ Buy the author a coffee](https://ko-fi.com/romanbarakov)
+
 [Українська](README.md) · **English**
 
 > The other board — **[POTUZHNE RADIO for ES3C28P (2.8″)](https://github.com/roman885-85/potuzhne-radio)**: the main

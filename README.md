@@ -1,5 +1,7 @@
 # ПОТУЖНЕ РАДІО — плата ES3C35P (3,5″)
 
+[☕ Пригостити автора кавою](https://ko-fi.com/romanbarakov)
+
 **Українська** · [English](README.en.md)
 
 > Інша плата — **[ПОТУЖНЕ РАДІО для ES3C28P (2,8″)](https://github.com/roman885-85/potuzhne-radio)**: основний
